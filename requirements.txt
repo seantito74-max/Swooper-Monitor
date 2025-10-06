@@ -1,0 +1,7 @@
+aiohttp
+pyyaml
+redis
+playwright
+fastapi
+pytest
+
